@@ -1,5 +1,6 @@
 {
   "name": "ai-exterior-visualizer",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "AI-powered home exterior design visualization using Google Gemini",
   "version": "1.0.0",
   "type": "module",

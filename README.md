@@ -197,7 +197,7 @@ This project was created for the Gemini AI Hackathon. Feel free to fork and exte
 
 ## 📄 License
 
-MIT License - See LICENSE file for details
+MITNC-1.0 License (MIT + NO CLAUDE) - See [LICENSE](LICENSE) file for details
 
 ## 🙏 Acknowledgments
 
